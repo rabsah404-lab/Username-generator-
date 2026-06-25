@@ -1,0 +1,8 @@
+{
+  "name": "Username Generator",
+  "description": "A high-readability retro pixel arcade username generator featuring game slot-style rolling reels, categories, theme decorations, and persistent log storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
